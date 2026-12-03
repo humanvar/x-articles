@@ -5,7 +5,7 @@
 | 中文名 | 人间变量 |
 | 英文名 | The Human Variable |
 | 显示名 | 人间变量 · The Human Variable |
-| 账号名 | X：待补；GitHub 仓库主页：544878/x-articles |
+| 账号名 | X：待补；GitHub：humanvar（github.com/humanvar/x-articles） |
 | 符号 | 斜体 *x* 外加圆圈（ⓧ），表示变量 |
 | 一句话 | 工具再强，决定结果的还是人。 |
 
