@@ -4,7 +4,6 @@
 > - 类型：AI 工具实操教程
 > - 标签：
 > - X 原文：链接
-> - 对标风格：
 > - 配套资源：[artifacts/](./artifacts/)
 
 ![首图：工作流怎么变了](./images/cover.png)

@@ -12,5 +12,5 @@
 ## 新建一篇
 
 1. 复制 `templates/article-template/` 到 `articles/年份/日期-短标题/`
-2. 填好开头的 6 行元信息，贴入正文
+2. 填好开头的 5 行元信息，贴入正文
 3. 配图放 `images/`，配置和数据放 `artifacts/`
